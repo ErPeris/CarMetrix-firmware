@@ -10,8 +10,8 @@
     "size": 2095904
   },
   "amoled": {
-    "ver": "0.9.83",
-    "file": "amoled/carmetrix-amoled-0.9.83.bin",
-    "size": 3582736
+    "ver": "0.9.85",
+    "file": "amoled/carmetrix-amoled-0.9.85.bin",
+    "size": 3585264
   }
 }
